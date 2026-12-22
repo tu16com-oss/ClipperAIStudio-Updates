@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.3.exe",
-  "sha256": "2095622de981935a749c3e7d58bde2029202d4f9c5cc936f62f8831250e344e8",
-  "release_notes": "Versión 1.0.3: aviso de credencial OpenAI en Piloto y Scanner, bloqueo de inicio si no se detecta y apertura predeterminada de la interfaz nueva."
+  "version": "1.0.4",
+  "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.4.exe",
+  "sha256": "53bdddb8897c737e489e2315bd252e3278195b859e1234ca7ac21d200b7c403e",
+  "release_notes": "Actualización en segundo plano: instalación silenciosa, cierre y reapertura automática de Clipper."
 }
