@@ -6,6 +6,5 @@
   "sha256": "ff7ad46e379ae8537913ba906f18a5b61e29bc6b781433f4a3e5e54f8f63085c",
   "full_size": 250244295,
   "release_notes": "Actualizador incremental firmado, descarga reanudable y recuperación transaccional; el instalador completo de Inno Setup se conserva.",
-  "delta_routes": {},
-  "asset_name": "ClipperAIStudio_Setup_1.0.5.exe"
+  "delta_routes": {}
 }
