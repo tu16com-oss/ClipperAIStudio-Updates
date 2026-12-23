@@ -1,17 +1,17 @@
 {
   "app_id": "clipper-ai-studio",
   "schema": 1,
-  "version": "1.0.6",
-  "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.6.exe",
-  "sha256": "8918c4d341d2dfa420b5700d60e5f4ff83ce5c8027a7834ccc8bb771088abfdc",
-  "full_size": 250259587,
-  "release_notes": "Actualizaciones automáticas con panel de progreso para instaladores completos y diferenciales; navegación simplificada sin Clipping Vision ni Editor manual.",
+  "version": "1.0.7",
+  "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.7.exe",
+  "sha256": "47f1ca5bd5552e0fa1d291c286f57abea5937b18bdffcaf9529de245b48d6971",
+  "full_size": 250258716,
+  "release_notes": "El panel de actualización muestra la versión disponible y espera a que pulses Iniciar actualización antes de descargar. Ahora no vuelve a Clipper sin repetir el aviso.",
   "delta_routes": {
-    "1.0.5": {
-      "target_version": "1.0.6",
-      "manifest_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.6/ClipperAIStudio_Update_1.0.6_from_1.0.5.json",
-      "signature_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.6/ClipperAIStudio_Update_1.0.6_from_1.0.5.json.sig",
-      "package_size": 56064521
+    "1.0.6": {
+      "target_version": "1.0.7",
+      "manifest_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.7/ClipperAIStudio_Update_1.0.7_from_1.0.6.json",
+      "signature_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.7/ClipperAIStudio_Update_1.0.7_from_1.0.6.json.sig",
+      "package_size": 55961080
     }
   }
 }
