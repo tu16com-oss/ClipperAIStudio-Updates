@@ -1,22 +1,22 @@
 {
   "app_id": "clipper-ai-studio",
   "schema": 1,
-  "version": "1.0.11",
-  "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.11.exe",
-  "sha256": "b53b02abfee4673dfb3da2bdd157f3a3fcd9cf580680b819b43fc3050541317a",
-  "full_size": 250264688,
-  "release_notes": "Evita que un helper ausente bloquee la actualización; ofrece el instalador firmado compatible.",
+  "version": "1.0.12",
+  "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.12.exe",
+  "sha256": "27ce1d3186b50fc26969892b38d596beb0f970a2bd1c3bb6130ea38134515cba",
+  "full_size": 250250763,
+  "release_notes": "Versión de prueba para verificar la detección y el relanzamiento de Clipper después de una actualización.",
   "delta_routes": {
-    "1.0.10": {
-      "target_version": "1.0.11",
-      "manifest_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.11/ClipperAIStudio_Update_1.0.11_from_1.0.10.json",
-      "signature_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.11/ClipperAIStudio_Update_1.0.11_from_1.0.10.json.sig",
-      "package_size": 37548335
+    "1.0.11": {
+      "target_version": "1.0.12",
+      "manifest_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.12/ClipperAIStudio_Update_1.0.12_from_1.0.11.json",
+      "signature_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.12/ClipperAIStudio_Update_1.0.12_from_1.0.11.json.sig",
+      "package_size": 37548660
     }
   },
   "bootstrapper": {
     "version": "1.0.1",
-    "url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.11/ClipperSetup.exe",
+    "url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.12/ClipperSetup.exe",
     "sha256": "7be1b9503d0d91f2f975e322258a3b3b367c44640c6ce9383e2f8d51bd50f7fc",
     "size": 18753308
   }
