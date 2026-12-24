@@ -1,28 +1,15 @@
 {
   "app_id": "clipper-ai-studio",
   "schema": 1,
-  "version": "1.0.14",
-  "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.14.exe",
-  "sha256": "61c5a3903f52553ea38dcbf779d50616991643b641a7b338d01e7c34f42fef3f",
-  "full_size": 250265625,
-  "release_notes": "Vista compacta al 85% en todas las vistas, con zoom ajustable y conservado. Actualizador incremental compatible desde 1.0.11 y 1.0.12.",
-  "delta_routes": {
-    "1.0.11": {
-      "target_version": "1.0.14",
-      "manifest_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.14/ClipperAIStudio_Update_1.0.14_from_1.0.11.json",
-      "signature_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.14/ClipperAIStudio_Update_1.0.14_from_1.0.11.json.sig",
-      "package_size": 56069948
-    },
-    "1.0.12": {
-      "target_version": "1.0.14",
-      "manifest_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.14/ClipperAIStudio_Update_1.0.14_from_1.0.12.json",
-      "signature_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.14/ClipperAIStudio_Update_1.0.14_from_1.0.12.json.sig",
-      "package_size": 74498424
-    }
-  },
+  "version": "1.0.15",
+  "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.15.exe",
+  "sha256": "fa1d1dadccbe0ad81607ccf0a99a120e09f975658b81b391763f70f2ca6d4f3b",
+  "full_size": 250260986,
+  "release_notes": "Corrige la validacion de la copia temporal de ClipperUpdater y conserva el zoom compacto del software al 85%. Las instalaciones existentes requieren ejecutar el instalador completo una vez para reemplazar el actualizador defectuoso.",
+  "delta_routes": {},
   "bootstrapper": {
     "version": "1.0.1",
-    "url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.14/ClipperSetup.exe",
+    "url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.15/ClipperSetup.exe",
     "sha256": "2687d2183163e5037b9d07a11cbbebad6862743e3bcac9ad78b208b7246ab430",
     "size": 18752173
   }
