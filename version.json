@@ -1,23 +1,23 @@
 {
   "app_id": "clipper-ai-studio",
   "schema": 1,
-  "version": "1.0.9",
-  "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.9.exe",
-  "sha256": "2174c50391c236595e1e63ebb5d737eab3cca30d214176b382f05b873aaffbf6",
-  "full_size": 250267629,
-  "release_notes": "Clipper AI Studio 1.0.9: prueba de detección de actualización y bootstrapper universal.",
+  "version": "1.0.10",
+  "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.10.exe",
+  "sha256": "aeb9837caeaf70d39d94b7a8d7afe7f82ffca5cd8f04971de49ea776a2545ccb",
+  "full_size": 250275264,
+  "release_notes": "reports\\RELEASE_1.0.10.md",
   "delta_routes": {
-    "1.0.8": {
-      "target_version": "1.0.9",
-      "manifest_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.9/ClipperAIStudio_Update_1.0.9_from_1.0.8.json",
-      "signature_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.9/ClipperAIStudio_Update_1.0.9_from_1.0.8.json.sig",
-      "package_size": 37548905
+    "1.0.9": {
+      "target_version": "1.0.10",
+      "manifest_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.10/ClipperAIStudio_Update_1.0.10_from_1.0.9.json",
+      "signature_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.10/ClipperAIStudio_Update_1.0.10_from_1.0.9.json.sig",
+      "package_size": 37548602
     }
   },
   "bootstrapper": {
-    "version": "1.0.0",
-    "url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.9/ClipperSetup.exe",
-    "sha256": "2687d2183163e5037b9d07a11cbbebad6862743e3bcac9ad78b208b7246ab430",
-    "size": 18752173
+    "version": "1.0.1",
+    "url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.10/ClipperSetup.exe",
+    "sha256": "7be1b9503d0d91f2f975e322258a3b3b367c44640c6ce9383e2f8d51bd50f7fc",
+    "size": 18753308
   }
 }
