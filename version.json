@@ -5,7 +5,7 @@
   "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.10.exe",
   "sha256": "aeb9837caeaf70d39d94b7a8d7afe7f82ffca5cd8f04971de49ea776a2545ccb",
   "full_size": 250275264,
-  "release_notes": "reports\\RELEASE_1.0.10.md",
+  "release_notes": "Corrige el panel de actualización y permite reparar instalaciones registradas con el ejecutable ausente.",
   "delta_routes": {
     "1.0.9": {
       "target_version": "1.0.10",
