@@ -1,23 +1,29 @@
 {
   "app_id": "clipper-ai-studio",
   "schema": 1,
-  "version": "1.0.12",
-  "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.12.exe",
-  "sha256": "27ce1d3186b50fc26969892b38d596beb0f970a2bd1c3bb6130ea38134515cba",
-  "full_size": 250250763,
-  "release_notes": "Versión de prueba para verificar la detección y el relanzamiento de Clipper después de una actualización.",
+  "version": "1.0.13",
+  "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.13.exe",
+  "sha256": "acc88839b048eb2da4e6637b7e3dafddf87c264806f7440ddc4cac22e1856615",
+  "full_size": 250258321,
+  "release_notes": "Corrección del handoff de actualización. Clipper ahora espera a que la ventana del actualizador confirme que está lista; si el helper falla o tarda más de 15 segundos, Clipper permanece abierto. Incluye compatibilidad de actualización incremental desde 1.0.11 y 1.0.12.",
   "delta_routes": {
     "1.0.11": {
-      "target_version": "1.0.12",
-      "manifest_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.12/ClipperAIStudio_Update_1.0.12_from_1.0.11.json",
-      "signature_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.12/ClipperAIStudio_Update_1.0.12_from_1.0.11.json.sig",
-      "package_size": 37548660
+      "target_version": "1.0.13",
+      "manifest_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.13/ClipperAIStudio_Update_1.0.13_from_1.0.11.json",
+      "signature_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.13/ClipperAIStudio_Update_1.0.13_from_1.0.11.json.sig",
+      "package_size": 55964022
+    },
+    "1.0.12": {
+      "target_version": "1.0.13",
+      "manifest_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.13/ClipperAIStudio_Update_1.0.13_from_1.0.12.json",
+      "signature_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.13/ClipperAIStudio_Update_1.0.13_from_1.0.12.json.sig",
+      "package_size": 55964022
     }
   },
   "bootstrapper": {
     "version": "1.0.1",
-    "url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.12/ClipperSetup.exe",
-    "sha256": "7be1b9503d0d91f2f975e322258a3b3b367c44640c6ce9383e2f8d51bd50f7fc",
-    "size": 18753308
+    "url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.13/ClipperSetup.exe",
+    "sha256": "2687d2183163e5037b9d07a11cbbebad6862743e3bcac9ad78b208b7246ab430",
+    "size": 18752173
   }
 }
