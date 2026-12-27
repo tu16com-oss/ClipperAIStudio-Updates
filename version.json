@@ -1,22 +1,22 @@
 {
   "app_id": "clipper-ai-studio",
   "schema": 1,
-  "version": "1.0.17",
-  "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.17.exe",
-  "sha256": "10c6b87fd4a29e51163433d06693909d2312bb3f34ec1adfc72a450a724bc80d",
-  "full_size": 251229216,
-  "release_notes": "Clipper AI Studio 1.0.17: corrige el paquete de Whisper incluyendo el modelo VAD necesario para procesar ventanas de análisis. Incluye actualización incremental desde 1.0.16.",
+  "version": "1.0.18",
+  "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.18.exe",
+  "sha256": "19d3c40263e1e0ed6fd14289f898daff332a829ea432311bac46df19ea1dc021",
+  "full_size": 251236321,
+  "release_notes": "Clipper AI Studio 1.0.18: Scanner fusiona momentos consecutivos cuando sus recortes se solapan, conserva la unión completa en un clip continuo y mantiene separados los momentos sin solapamiento.",
   "delta_routes": {
-    "1.0.16": {
-      "target_version": "1.0.17",
-      "manifest_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.17/ClipperAIStudio_Update_1.0.17_from_1.0.16.json",
-      "signature_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.17/ClipperAIStudio_Update_1.0.17_from_1.0.16.json.sig",
-      "package_size": 38635796
+    "1.0.17": {
+      "target_version": "1.0.18",
+      "manifest_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.18/ClipperAIStudio_Update_1.0.18_from_1.0.17.json",
+      "signature_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.18/ClipperAIStudio_Update_1.0.18_from_1.0.17.json.sig",
+      "package_size": 37560354
     }
   },
   "bootstrapper": {
     "version": "1.0.1",
-    "url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.17/ClipperSetup.exe",
+    "url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.18/ClipperSetup.exe",
     "sha256": "2687d2183163e5037b9d07a11cbbebad6862743e3bcac9ad78b208b7246ab430",
     "size": 18752173
   }
