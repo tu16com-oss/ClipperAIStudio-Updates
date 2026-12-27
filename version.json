@@ -1,15 +1,15 @@
 {
   "app_id": "clipper-ai-studio",
   "schema": 1,
-  "version": "1.0.15",
-  "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.15.exe",
-  "sha256": "fa1d1dadccbe0ad81607ccf0a99a120e09f975658b81b391763f70f2ca6d4f3b",
-  "full_size": 250260986,
-  "release_notes": "Corrige la validacion de la copia temporal de ClipperUpdater y conserva el zoom compacto del software al 85%. Las instalaciones existentes requieren ejecutar el instalador completo una vez para reemplazar el actualizador defectuoso.",
+  "version": "1.0.16",
+  "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.16.exe",
+  "sha256": "38f459e03e37794485856fe9e38911cd377951ea8c8f630ba5425567b9ffb4e6",
+  "full_size": 250263832,
+  "release_notes": "Clipper AI Studio 1.0.16: los clips automáticos usan el contexto detectado para identificarlos; incluye mejoras recientes de Scanner y monitor en vivo.",
   "delta_routes": {},
   "bootstrapper": {
     "version": "1.0.1",
-    "url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.15/ClipperSetup.exe",
+    "url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.16/ClipperSetup.exe",
     "sha256": "2687d2183163e5037b9d07a11cbbebad6862743e3bcac9ad78b208b7246ab430",
     "size": 18752173
   }
