@@ -5,8 +5,15 @@
   "download_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/latest/download/ClipperAIStudio_Setup_1.0.16.exe",
   "sha256": "38f459e03e37794485856fe9e38911cd377951ea8c8f630ba5425567b9ffb4e6",
   "full_size": 250263832,
-  "release_notes": "Clipper AI Studio 1.0.16: los clips automáticos usan el contexto detectado para identificarlos; incluye mejoras recientes de Scanner y monitor en vivo.",
-  "delta_routes": {},
+  "release_notes": "Clipper AI Studio 1.0.16: los clips automáticos usan el contexto detectado para identificarlos; incluye mejoras de Scanner y monitor en vivo. Actualización incremental disponible desde 1.0.15.",
+  "delta_routes": {
+    "1.0.15": {
+      "target_version": "1.0.16",
+      "manifest_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.16/ClipperAIStudio_Update_1.0.16_from_1.0.15.json",
+      "signature_url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.16/ClipperAIStudio_Update_1.0.16_from_1.0.15.json.sig",
+      "package_size": 37776333
+    }
+  },
   "bootstrapper": {
     "version": "1.0.1",
     "url": "https://github.com/tu16com-oss/ClipperAIStudio-Updates/releases/download/v1.0.16/ClipperSetup.exe",
